@@ -17,3 +17,5 @@ title={c('Info')
 ...
 {isIPv6Enabled(server.Features) && <IPv6Icon />}
 ```
+
+The IPv6 values in `servers.json` are that flag, taken from the full server list the Proton VPN Linux app downloads (2026-12-14).
